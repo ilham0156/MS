@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #555;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .container {
+        width: 360px;
+        height: 640px;
+        background: #fff;
+        border-radius: 15px;
+        overflow: hidden;
+      }
+
+      /* HEADER */
+      .header {
+        background: orange;
+        height: 230px;
+        text-align: center;
+        padding-top: 20px;
+      }
+
+      .header h2 {
+        margin-bottom: 15px;
+      }
+
+      /* AVATAR ICON */
+      .avatar {
+        width: 80px;
+        height: 80px;
+        background: #fff;
+        border-radius: 50%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 40px;
+        border: 3px solid #fff;
+      }
+
+      .email {
+        margin-top: 10px;
+        font-size: 14px;
+      }
+
+      /* CONTENT */
+      .content {
+        background: #ffd2a1;
+        height: calc(100% - 230px);
+        border-top-left-radius: 40px;
+        border-top-right-radius: 40px;
+
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        padding-bottom: 40px;
+      }
+
+      .logout {
+        background: #3f6ad8;
+        color: white;
+        border: none;
+        padding: 12px 50px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>Settings</h2>
+
+        <!-- ICON KARAKTER -->
+        <div class="avatar">👤</div>
+
+        <p class="email">AurellioSyaPutra@gmail.com</p>
+      </div>
+
+      <div class="content">
+        <button class="logout">Logout</button>
+      </div>
+    </div>
+  </body>
+</html>

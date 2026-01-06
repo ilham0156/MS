@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Meeting</title>
+    <link rel="stylesheet" href="meeting.css" />
+  </head>
+  <body>
+    <div class="header">
+      <span class="time" id="current-time">9:41</span>
+      <h1 class="title">New Meeting</h1>
+    </div>
+
+    <div class="container">
+      <div class="card input-card">
+        <div class="icon-box">T</div>
+        <input type="text" id="meeting-title" placeholder="Meeting Title" />
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div class="left">
+            <span class="icon">👥</span>
+            <p>Add Participants</p>
+          </div>
+          <span class="arrow">›</span>
+        </div>
+        <div class="participant-list">
+          <div class="person">
+            <div class="img-placeholder">NS</div>
+            <div>
+              <p class="role">Manager Assistant</p>
+              <p class="name">Natasha Smith</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="row">
+          <div class="left">
+            <span class="icon">⏰</span>
+            <p>Date & Time</p>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="row space">
+          <p>Start</p>
+          <input type="datetime-local" id="start-time" class="datetime-input" />
+        </div>
+        <div class="row space">
+          <p>End</p>
+          <input type="datetime-local" id="end-time" class="datetime-input" />
+        </div>
+      </div>
+
+      <div class="card input-card">
+        <div class="icon-box">I</div>
+        <input type="text" id="meeting-desc" placeholder="Add Description" />
+      </div>
+
+      <button class="create-btn" onclick="handleCreateMeeting()">
+        Create Meeting
+      </button>
+    </div>
+
+    <script>
+      // Logika untuk menyimpan data
+      function handleCreateMeeting() {
+        const meeting = {
+          title: document.getElementById("meeting-title").value,
+          start: document.getElementById("start-time").value,
+          end: document.getElementById("end-time").value,
+          desc: document.getElementById("meeting-desc").value,
+        };
+
+        if (!meeting.title || !meeting.start) {
+          alert("Harap isi Judul dan Waktu Meeting!");
+          return;
+        }
+
+        console.log("Data Meeting Disimpan:", meeting);
+        alert("Meeting Berhasil Dibuat!\nJudul: " + meeting.title);
+
+        // Simpan ke LocalStorage agar tidak hilang saat refresh
+        localStorage.setItem("lastMeeting", JSON.stringify(meeting));
+      }
+    </script>
+  </body>
+</html>

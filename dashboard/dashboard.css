@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  background: #ff7a00;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.top-header {
+  position: relative;
+  padding: 20px;
+  color: white;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.time {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Menata posisi kedua ikon agar sejajar di kanan */
+.icons {
+  position: absolute;
+  top: 25px;
+  right: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.icons i {
+  font-size: 24px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.icons i:hover {
+  opacity: 0.7;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* CARD & PROFILE */
+.card {
+  background: white;
+  width: 85%;
+  max-width: 380px;
+  margin: 20px auto;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.name {
+  margin-top: 15px;
+  color: #333;
+  font-size: 20px;
+  font-weight: bold;
+}
+.clock {
+  font-size: 42px;
+  margin: 10px 0;
+  color: #3c55d1;
+  font-weight: bold;
+}
+.date {
+  opacity: 0.7;
+  color: #333;
+}
+.divider {
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+  margin-top: 20px;
+}
+
+/* MENU UTAMA */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  flex: 1;
+}
+
+.icon-box {
+  background: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 8px;
+}
+
+.icon-box i {
+  font-size: 28px;
+  color: #ff8c00;
+}
+.menu-item p {
+  color: white;
+  font-weight: bold;
+  margin: 0;
+  font-size: 15px;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #eaeaea;
+  height: 70px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+.nav-icon {
+  font-size: 28px;
+  color: #999;
+  cursor: pointer;
+}

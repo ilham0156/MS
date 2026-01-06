@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Suggestion</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="suggestion.css" />
+  </head>
+  <body>
+    <div class="header">
+      <i class="fas fa-chevron-left" onclick="history.back()"></i>
+      <h2>Anonymous Suggestion</h2>
+    </div>
+
+    <div class="container">
+      <div class="tab-btn">Suggestion</div>
+
+      <div class="input-card">
+        <textarea
+          id="msg"
+          placeholder="Send anonymous suggestion. . ."
+        ></textarea>
+        <div class="icon-pen">
+          <i class="fas fa-pen-nib"></i>
+        </div>
+      </div>
+
+      <button class="send-btn" onclick="sendToHR()">Send to HR</button>
+
+      <div class="footer-title">Anonymous suggestion box</div>
+
+      <div class="history-card">
+        <div class="badge"><i class="fas fa-comment"></i> Suggestions</div>
+        <p class="text">
+          I feel uncertain about my future due to the economic climate. I'd
+          appreciate more transparency from the leadership team...
+        </p>
+        <p class="meta">Anonymous - Created Jan 25, 08:30</p>
+        <div class="actions">
+          <span>Share</span>
+          <span>Reply Privately</span>
+          <span>Mark as read</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function sendToHR() {
+        const msg = document.getElementById("msg").value;
+        if (msg.trim() === "") {
+          alert("Please write your suggestion first!");
+          return;
+        }
+        // Simulasi pengiriman ke sistem HR
+        alert(
+          "Sent! Your identity remains anonymous. Message forwarded to HR."
+        );
+        document.getElementById("msg").value = "";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notification & News</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="notif-news.css" />
+  </head>
+  <body>
+    <div class="header">
+      <i class="fas fa-bell" id="header-icon"></i>
+      <h2 id="page-title">Notification</h2>
+    </div>
+
+    <div class="tab-container">
+      <div id="tab-notif" class="tab active-tab" onclick="switchTab('notif')">
+        Notification
+      </div>
+      <div id="tab-news" class="tab" onclick="switchTab('news')">News</div>
+    </div>
+
+    <div class="content-area" id="main-content">
+      <div class="empty-state">
+        <i class="fas fa-bell-slash"></i>
+        <p>No notifications today</p>
+      </div>
+    </div>
+
+    <div class="bottom-nav">
+      <div class="nav-curve"></div>
+      <i
+        class="fas fa-home nav-icon"
+        onclick="location.href='./dashboard.html'"
+      ></i>
+      <i class="fas fa-user-circle nav-icon"></i>
+    </div>
+
+    <script>
+      function switchTab(type) {
+        const title = document.getElementById("page-title");
+        const icon = document.getElementById("header-icon");
+        const content = document.getElementById("main-content");
+        const tabNotif = document.getElementById("tab-notif");
+        const tabNews = document.getElementById("tab-news");
+
+        if (type === "notif") {
+          title.innerText = "Notification";
+          icon.className = "fas fa-bell";
+          tabNotif.classList.add("active-tab");
+          tabNews.classList.remove("active-tab");
+          content.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-bell-slash"></i>
+                        <p>No notifications today</p>
+                    </div>`;
+        } else {
+          title.innerText = "News";
+          icon.className = "fas fa-newspaper";
+          tabNews.classList.add("active-tab");
+          tabNotif.classList.remove("active-tab");
+          content.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-newspaper"></i>
+                        <p>No news published yet</p>
+                    </div>`;
+        }
+      }
+
+      // Script untuk menangkap klik dari menu News di dashboard
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("tab") === "news") {
+        switchTab("news");
+      }
+    </script>
+  </body>
+</html>

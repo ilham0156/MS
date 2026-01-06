@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  background: #ff7a00; /* Orange sesuai dashboard */
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 15px;
+}
+
+.header i {
+  font-size: 20px;
+  cursor: pointer;
+}
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.tab-btn {
+  background: #5d56b1; /* Warna ungu sesuai gambar */
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.input-card {
+  background: #e0e0e0; /* Warna abu-abu muda sesuai gambar */
+  border-radius: 15px;
+  padding: 20px;
+  position: relative;
+  min-height: 150px;
+}
+
+textarea {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  color: #666;
+  resize: none;
+  height: 100px;
+}
+
+.icon-pen {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: #666;
+  font-size: 24px;
+}
+
+.send-btn {
+  width: 100%;
+  background: white;
+  color: #ff7a00;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.footer-title {
+  margin: 30px 0 15px;
+  font-weight: bold;
+}
+
+/* History Card Style */
+.history-card {
+  background: white;
+  color: #333;
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 13px;
+}
+
+.badge {
+  background: #f0f0f0;
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.meta {
+  color: #999;
+  font-size: 11px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #555;
+}

@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  background: #f4f7f6;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  padding: 25px 20px 10px;
+  display: flex;
+  align-items: center;
+  background: white;
+}
+
+.header i {
+  color: #3c55d1;
+  font-size: 22px;
+  margin-right: 12px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Tab Container */
+.tab-container {
+  display: flex;
+  background: #e6e6e6;
+  margin: 15px 20px;
+  border-radius: 15px;
+  padding: 5px;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #888;
+  transition: 0.3s;
+}
+
+.active-tab {
+  background: white;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Content Area */
+.content-area {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* State Kosong */
+.empty-state {
+  text-align: center;
+  margin-top: 80px;
+  color: #bbb;
+}
+
+.empty-state i {
+  font-size: 70px;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.empty-state p {
+  font-size: 18px;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+  background: white;
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 35px 35px 0 0;
+  box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.nav-curve {
+  position: absolute;
+  top: -15px;
+  width: 70px;
+  height: 35px;
+  background: #f4f7f6;
+  border-radius: 0 0 70px 70px;
+}
+
+.nav-icon {
+  font-size: 30px;
+  color: #3c55d1;
+  cursor: pointer;
+}
